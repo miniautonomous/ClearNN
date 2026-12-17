@@ -1,0 +1,5 @@
+{
+  "model": "ViT",
+  "visualize": false,
+  "save_weights": false
+}
